@@ -1,0 +1,1 @@
+{"args": [[{"method": "GET", "pattern": "/admin", "role": "admin"}], "GET", "/admin/..;bar"], "fn": "matchRoute"}
