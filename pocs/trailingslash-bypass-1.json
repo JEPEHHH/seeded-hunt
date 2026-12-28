@@ -1,1 +1,1 @@
-fatal: path 'pocs/trailingslash-bypass-1.json' exists on disk, but not in 'submission/alg-none-bypass'
+{"fn":"matchRoute","args":[[{"method":"GET","pattern":"/api","role":"api"}],"GET","/api/"]}
